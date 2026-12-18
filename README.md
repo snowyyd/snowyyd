@@ -4,7 +4,7 @@
 ### 👇 Get in touch!
 - 🐧 Fedora Account: https://accounts.fedoraproject.org/user/snowyyd/
 - 📧 E-mail: `<my username> (at) proton.me`
-- 👥 Matrix: `@<my username>:fedora.im`
+- 👥 Matrix: `@<my username>:fedora.im` / `@<my username>:matrix.org`
 - Also `@n0bodysec` at several other places
 
 <!-- Stack -->
